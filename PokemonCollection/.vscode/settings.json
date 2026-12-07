@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "PokemonServer/lib/ojdbc11.jar",
+        "PokemonServer/lib/lombok.jar"
+    ]
+}

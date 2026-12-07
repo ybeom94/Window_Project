@@ -1,0 +1,15 @@
+# Java 빌드 결과물
+**/bin/
+**/target/
+*.class
+
+# 로그 파일
+*.log
+
+# 환경 변수 및 DB 접속 설정
+.env
+**/db.properties
+
+# OS 임시 파일
+.DS_Store
+Thumbs.db
